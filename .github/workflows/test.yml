@@ -126,6 +126,6 @@ jobs:
           exit 1
         fi
     - name: golangci-lint
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         working-directory: ${{ matrix.dir }}
